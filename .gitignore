@@ -1,0 +1,22 @@
+node_modules/
+.env
+.env.local
+.mcp.json
+
+# Artefacts de tests
+logs/
+log/
+*.log
+results/
+allure-results/
+allure-report/
+screenshots/
+
+# Binaires d'app (ne pas committer les .apk)
+apps/*.apk
+apps/*.zip
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
